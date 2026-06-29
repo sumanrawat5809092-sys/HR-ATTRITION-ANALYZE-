@@ -18,21 +18,10 @@ This project analyzes employee attrition data to identify the key factors influe
 
 ## 📂 Dataset
 
-The dataset contains employee-related information such as:
-
-* Employee ID
-* Age
-* Gender
-* Department
-* Job Role
-* Monthly Income
-* Education
-* Marital Status
-* Years at Company
-* Job Satisfaction
-* Work-Life Balance
-* Overtime
-* Attrition Status
+The Dataset used in this project is included in this repository as **HR Employee-Attrition.csv**.
+It contains emplyee-related information such as age , department , job role , education , monthly salary , 
+gender , marital status , years at company , work life balance and attrition status etc . The dataset 
+was used for SQL analysis and Power BI dashboard development .
 
 ---
 
